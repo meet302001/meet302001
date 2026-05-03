@@ -71,9 +71,5 @@ End-to-end: vLLM serving Mistral 7B → RAGAS evaluation → MLflow tracking →
 
 ---
 
-## Reach Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhanushalimeet/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bhanushalimeet302001@gmail.com)
 
 > Always down to talk GPU schedulers, inference serving, or why your Prometheus is OOMing again.
