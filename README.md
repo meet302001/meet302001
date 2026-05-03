@@ -60,7 +60,7 @@ End-to-end: vLLM serving Mistral 7B → RAGAS evaluation → MLflow tracking →
 ![AWS DEA](https://img.shields.io/badge/AWS-Data_Engineer_Associate-FF9900?style=flat-square&logo=amazon-aws)
 ![Databricks](https://img.shields.io/badge/Databricks-Data_Engineer_Associate-FF3621?style=flat-square&logo=databricks)
 ![NVIDIA](https://img.shields.io/badge/NVIDIA-NCA--AIIO-76B900?style=flat-square&logo=nvidia)
-![CKA](in-progress)
+![CKA](https://img.shields.io/badge/CKA-In_Progress-326CE5?style=flat-square&logo=kubernetes)
 
 ---
 
@@ -71,9 +71,9 @@ End-to-end: vLLM serving Mistral 7B → RAGAS evaluation → MLflow tracking →
 
 ---
 
-## 🔗 Reach Me
+## Reach Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/meetbhanushali/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:meetbhanushali2k1@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhanushalimeet/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bhanushalimeet302001@gmail.com)
 
 > Always down to talk GPU schedulers, inference serving, or why your Prometheus is OOMing again.
