@@ -13,7 +13,7 @@ open_to:         AI Infrastructure roles (Anthropic, CoreWeave, Together AI, Bas
 
 ---
 
-## 🛠 Stack I Run in Production
+## Stack I Run in Production
 
 **Orchestration & Compute**
 `EKS` `Kubernetes` `Helm` `Karpenter` `EC2` `g5.xlarge (A10G)` `GPU Operator`
