@@ -2,7 +2,7 @@
 
 **DevOps / SRE Engineer** building toward **AI Infrastructure**. Based in New York City, NY.
 
-I run production infra for a financial trading platform — 30+ EC2 nodes, 10+ microservices, EKS, Prometheus/Grafana/Loki, Vault, APISIX. Lately I've been going deep on **GPU serving, LLM inference, and Kubernetes at scale** because that's where the interesting problems are.
+I run production infra for a social trading platform — 30+ EC2 nodes, 10+ microservices, EKS, Prometheus/Grafana/Loki, Vault, APISIX. Lately I've been going deep on **GPU serving, LLM inference, and Kubernetes at scale** because that's where the interesting problems are.
 
 ```yaml
 current_role:    DevOps/MLOps @ Traderware Inc.
